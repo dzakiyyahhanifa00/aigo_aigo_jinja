@@ -323,7 +323,7 @@ header::before {
     padding: 1.5rem;
     font-weight: 600;
     color: var(--text-dark);
-    background-image: url();
+    background-image: url('../assets/showcase.jpg');
     background-size: cover;
     background-position: center center;
     background-repeat: no-repeat;
@@ -392,7 +392,7 @@ header::before {
   width: 100%;
 }
 .swiper-slide {
-  min-width: 375px;
+ min-width: 375px;
 }
 
 .client-card {

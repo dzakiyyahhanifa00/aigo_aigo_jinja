@@ -66,7 +66,7 @@ scrollReveal().reveal(".discover-card", {
 });
 
 const swiper = new Swiper(".swiper", {
-    slidesPerView: 3,
-    spaceBetween: 20,
+    slidePerView: "auto",
+    spaceBetween: 30,
     loop: true,
 });
